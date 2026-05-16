@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: clean_deliveries
+      - name: clean_driver_vehicles
+
+models:
+  - name: stg_clean_deliveries
+  - name: stg_driver_vehicles

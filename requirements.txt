@@ -1,0 +1,12 @@
+pandas
+pyspark
+
+# Database Connections
+psycopg2-binary
+SQLAlchemy
+
+# Configuration Management
+python-dotenv
+
+pyarrow
+fastparquet

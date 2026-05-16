@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: fct_driver_performance
+    description: "One row per driver, summarizing total revenue, total mileage, and total deliveries."
+    columns:
+      - name: driver_id
+        description: "Primary key for the driver."
+        tests:
+          - unique
+          - not_null
+
+      - name: total_deliveries
+        description: "Total number of deliveries per rider."
+        tests:
+          - not_null
+
+      - name: total_revenue
+        description: "Total revenue per rider."
+        tests:
+          - not_null
+
+      - name: total_mileage
+        description: "Total mileage per rider."
+        tests:
+          - not_null

@@ -1,0 +1,19 @@
+name: "global_fleet_pipeline"
+version: "1.0.0"
+config-version: 2
+
+# This must match the name in profiles.yml
+profile: "global_fleet_pipeline"
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  global_fleet_pipeline:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
